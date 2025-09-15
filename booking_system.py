@@ -58,3 +58,16 @@ while True:
         except ValueError:
             print("Invalid date format. Please use YYYY-MM-DD.")
             continue
+
+    nights = (end_date - start_date).days
+    total_cost = nights * PricePerNight[loc_choice][prop_choice]
+    print(f"\nYour booking from {start_date_str} to {end_date_str} is available!")
+    print(f"Total cost for {nights} nights: ${total_cost}")
+    confirm = input("Do you want to confirm the booking? (yes/no): ").strip().lower()
+    if confirm == 'yes':
+        print("Booking confirmed! Thank you for using our service.\n")
+    else:
+        print("Booking cancelled.")
+    confirm = input("Do you want to add new booking? (yes/no): ").strip().lower()
+    if confirm != 'yes':
+        exit()
