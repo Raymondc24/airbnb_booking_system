@@ -1,0 +1,19 @@
+import datetime
+
+location = ["United States", "Canada", "Mexico"]
+propertyName = [["Chalet in Skykomish, Washington", "Cabin in Hancock, New York", "Cottage in Big Bear Lake, California", "Villa in Miami, Florida", "Penthouse in New York City, New York"],
+                ["Cabin in Nelson", "Cottage in Tofino", "Villa in Whistler", "Penthouse in Toronto", "Chalet in Banff"],
+                ["Tiny home in Puerto Escondido", "Cottage in San Miguel de Allende", "Villa in Tulum", "Penthouse in Mexico City", "Chalet in Valle de Bravo"]]
+NumberOfBedrooms = [[3, 2, 3, 2, 1],
+                    [2, 3, 1, 2, 3],
+                    [1, 2, 3, 2, 3]]
+PricePerNight = [[250, 200, 300, 400, 500],
+                 [220, 280, 350, 450, 600],
+                 [150, 180, 320, 400, 550]]
+ReviewScore = [[4.5, 4.0, 4.8, 4.7, 4.9],
+               [4.3, 4.6, 4.9, 4.8, 4.7],
+               [4.2, 4.4, 4.6, 4.5, 4.8]]
+AvailableDates = [[["2023-10-01", "2023-10-15"], ["2023-11-01", "2023-11-10"], ["2023-12-01", "2023-12-20"], ["2024-01-05", "2024-01-25"], ["2024-02-10", "2024-02-28"]],
+                  [["2023-10-05", "2023-10-20"], ["2023-11-15", "2023-11-30"], ["2023-12-10", "2023-12-25"], ["2024-01-10", "2024-01-30"], ["2024-02-15", "2024-02-28"]],
+                  [["2023-10-10", "2023-10-25"], ["2023-11-20", "2023-11-30"], ["2023-12-15", "2023-12-30"], ["2024-01-15", "2024-01-31"], ["2024-02-20", "2024-02-28"]]]
+
