@@ -17,3 +17,13 @@ AvailableDates = [[["2023-10-01", "2023-10-15"], ["2023-11-01", "2023-11-10"], [
                   [["2023-10-05", "2023-10-20"], ["2023-11-15", "2023-11-30"], ["2023-12-10", "2023-12-25"], ["2024-01-10", "2024-01-30"], ["2024-02-15", "2024-02-28"]],
                   [["2023-10-10", "2023-10-25"], ["2023-11-20", "2023-11-30"], ["2023-12-15", "2023-12-30"], ["2024-01-15", "2024-01-31"], ["2024-02-20", "2024-02-28"]]]
 
+while True:
+    print("\nWelcome to the Vacation Rental Booking System!")
+    print("Please select a location:")
+    for i, loc in enumerate(location):
+        print(f"{i + 1}. {loc}")
+    loc_choice = int(input("Enter the number corresponding to your choice: ")) - 1
+
+    if loc_choice < 0 or loc_choice >= len(location):
+        print("Invalid choice. Please try again.")
+        continue
