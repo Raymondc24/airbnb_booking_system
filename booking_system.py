@@ -27,3 +27,13 @@ while True:
     if loc_choice < 0 or loc_choice >= len(location):
         print("Invalid choice. Please try again.")
         continue
+
+    print(f"\nYou selected {location[loc_choice]}. Here are the available properties:")
+    for i, prop in enumerate(propertyName[loc_choice]):
+        print(f"{i + 1}. {prop} - {NumberOfBedrooms[loc_choice][i]} bedrooms - ${PricePerNight[loc_choice][i]} per night - Review Score: {ReviewScore[loc_choice][i]}")
+
+    prop_choice = int(input("Enter the number of the property you want to book: ")) - 1
+
+    if prop_choice < 0 or prop_choice >= len(propertyName[loc_choice]):
+        print("Invalid choice. Please try again.")
+        continue
