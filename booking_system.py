@@ -37,3 +37,24 @@ while True:
     if prop_choice < 0 or prop_choice >= len(propertyName[loc_choice]):
         print("Invalid choice. Please try again.")
         continue
+
+    print(f"\nYou selected {propertyName[loc_choice][prop_choice]}. Available dates are:")
+    print("From", AvailableDates[loc_choice][prop_choice][0], "to", AvailableDates[loc_choice][prop_choice][1])
+
+    while True:
+        start_date_str = input("Enter your desired start date (YYYY-MM-DD): ")
+        end_date_str = input("Enter your desired end date (YYYY-MM-DD): ")
+        try:
+            start_date = datetime.datetime.strptime(start_date_str, "%Y-%m-%d").date()
+            end_date = datetime.datetime.strptime(end_date_str, "%Y-%m-%d").date()
+            if end_date <= start_date:
+                print("End date must be after start date. Please try again.")
+                continue
+            validdate = (start_date >= datetime.datetime.strptime(AvailableDates[loc_choice][prop_choice][0], "%Y-%m-%d").date() and end_date <= datetime.datetime.strptime(AvailableDates[loc_choice][prop_choice][1], "%Y-%m-%d").date())
+            if not validdate:
+                print("Selected dates are not available. Please try again.")
+                continue
+            break
+        except ValueError:
+            print("Invalid date format. Please use YYYY-MM-DD.")
+            continue
